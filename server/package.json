@@ -1,0 +1,18 @@
+{
+  "name": "manga-reader-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "archiver": "^8.0.0",
+    "axios": "^1.18.1",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "image-size": "^1.1.1",
+    "p-limit": "^7.3.0"
+  }
+}
